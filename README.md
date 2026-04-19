@@ -1,11 +1,11 @@
 
 ````md
-# 🎮 Lila Games Assignment - XoXo Multiplayer Tic-Tac-Toe
+# 🎮 Lila Games Assignment - LILA Multiplayer Tic-Tac-Toe
 
 ## 🔗 Links
 
-- 🌐 Live Demo: https://xoxo.sadiqueazmi.in  
-- 💻 GitHub Repository: https://github.com/smazmi/lilagames-assignment  
+- 🌐 Live Demo: https://lila-two-sooty.vercel.app/  
+- 💻 GitHub Repository: https://github.com/Santosh130602/lila 
 
 ---
 
