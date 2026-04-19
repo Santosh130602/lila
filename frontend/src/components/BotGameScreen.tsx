@@ -91,6 +91,7 @@ function BotEndOverlay({ result, scores, onRematch, onExit }: any) {
         <motion.div initial={{ scale: 2, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} className="text-center">
           <h2 className={`text-7xl font-black italic tracking-tighter ${config.color}`}>{config.heading}</h2>
           <p className="text-[10px] uppercase font-black tracking-[0.3em] text-white/60 mt-2">{config.reasonText}</p>
+          <p className="text-[10px] uppercase font-black tracking-[0.3em] text-white/60 mt-2">{scores}</p>
         </motion.div>
 
         <div className="bg-white/5 border border-white/10 rounded-3xl p-6 flex flex-col gap-4">
