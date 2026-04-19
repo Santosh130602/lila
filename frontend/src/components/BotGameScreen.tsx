@@ -71,6 +71,39 @@ function StatusIndicator({ label, value, color = "text-white/40" }: any) {
 }
 
 // ── End Overlay (Consistent with EndScreen) ──────────────────────────────────
+// function BotEndOverlay({ result, scores, onRematch, onExit }: any) {
+//   const isWin  = result === 'win';
+//   const isDraw = result === 'draw';
+
+//   const config = {
+//     heading: isDraw ? 'DRAW' : isWin ? 'VICTORY' : 'DEFEAT',
+//     color: isDraw ? 'text-gray-400' : isWin ? 'text-accent' : 'text-red-500',
+//     bgColor: isDraw ? 'bg-gray-900/80' : isWin ? 'bg-accent/10' : 'bg-red-950/20',
+//     reasonText: isDraw ? 'Strategic Stalemate' : isWin ? 'Ghost Protocol Cleared' : 'Neural Override Active',
+//   };
+
+//   return (
+//     <motion.div 
+//       initial={{ opacity: 0 }} animate={{ opacity: 1 }}
+//       className={`absolute inset-0 z-50 flex flex-col items-center justify-center px-6 backdrop-blur-md ${config.bgColor}`}
+//     >
+//       <div className="w-full max-w-[400px] flex flex-col gap-10">
+//         <motion.div initial={{ scale: 2, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} className="text-center">
+//           <h2 className={`text-7xl font-black italic tracking-tighter ${config.color}`}>{config.heading}</h2>
+//           <p className="text-[10px] uppercase font-black tracking-[0.3em] text-white/60 mt-2">{config.reasonText}</p>
+//         </motion.div>
+
+//         <div className="bg-white/5 border border-white/10 rounded-3xl p-6 flex flex-col gap-4">
+//           <div className="flex gap-3 w-full">
+//             <button onClick={onRematch} className="flex-1 py-4 rounded-xl font-black uppercase tracking-widest text-xs bg-accent text-black">Rematch</button>
+//             <button onClick={onExit} className="flex-1 py-4 rounded-xl font-black uppercase tracking-widest text-xs bg-white/10 border border-white/10">Quit</button>
+//           </div>
+//         </div>
+//       </div>
+//     </motion.div>
+//   );
+// }
+
 function BotEndOverlay({ result, scores, onRematch, onExit }: any) {
   const isWin  = result === 'win';
   const isDraw = result === 'draw';
@@ -88,10 +121,18 @@ function BotEndOverlay({ result, scores, onRematch, onExit }: any) {
       className={`absolute inset-0 z-50 flex flex-col items-center justify-center px-6 backdrop-blur-md ${config.bgColor}`}
     >
       <div className="w-full max-w-[400px] flex flex-col gap-10">
+        {/* ADD THIS SCORE SECTION */}
+        <div className="text-center hidden">
+          <p className="text-sm text-white/50">Score</p>
+          <div className="flex justify-center gap-8 text-3xl font-bold">
+            <span>You: {scores.player}</span>
+            <span>Bot: {scores.bot}</span>
+          </div>
+        </div>
+
         <motion.div initial={{ scale: 2, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} className="text-center">
           <h2 className={`text-7xl font-black italic tracking-tighter ${config.color}`}>{config.heading}</h2>
           <p className="text-[10px] uppercase font-black tracking-[0.3em] text-white/60 mt-2">{config.reasonText}</p>
-          <p className="text-[10px] uppercase font-black tracking-[0.3em] text-white/60 mt-2">{scores}</p>
         </motion.div>
 
         <div className="bg-white/5 border border-white/10 rounded-3xl p-6 flex flex-col gap-4">

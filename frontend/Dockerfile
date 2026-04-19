@@ -13,7 +13,8 @@ ENV VITE_NAKAMA_KEY=${VITE_NAKAMA_KEY}
 ENV VITE_NAKAMA_SSL=${VITE_NAKAMA_SSL}
 
 COPY package.json bun.lock ./
-RUN bun install --frozen-lockfile
+# RUN bun install --frozen-lockfile
+RUN bun install
 
 COPY . .
 RUN bun run build

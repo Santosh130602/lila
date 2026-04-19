@@ -4,7 +4,7 @@
 
 ## 🔗 Links
 
-- 🌐 Live Demo: https://lila-two-sooty.vercel.app/  
+
 - 💻 GitHub Repository: https://github.com/Santosh130602/lila 
 
 ---
@@ -83,7 +83,7 @@ This is a **server-authoritative Tic-Tac-Toe game** built using **Nakama**, supp
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/smazmi/lilagames-assignment.git
+git clone https://github.com/Santosh130602/lila
 cd lilagames-assignment
 ````
 
